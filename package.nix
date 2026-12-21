@@ -4,11 +4,11 @@ let
   # Platform detection and corresponding hashes
   # These hashes are automatically updated by GitHub Actions
   platformHashes = {
-    "x86_64-linux" = "sha256-z1yUMBAF6yaRqlJqH7XyKVrYfOqWC4wQrx76PghXxmg=";
-    "aarch64-linux" = "sha256-Tg7/k3qU6kWjVK2RuN42GJPjObbdjudVUfL0ztcbywA=";
-    "x86_64-darwin" = "sha256-P1GcU4YV0C94EYqGnUqwSHEwVsjy2jpVGtcHM4bqvxQ=";
-    "aarch64-darwin" = "sha256-o4Ljb7mbAe9RTDMg9XA0TAq0CvvqVEie7nC4OH5IUIE=";
-    "x86_64-windows" = "sha256-Rkgsc604xAJjoUUy7ejgx52bNAFdubTJ2AoQ1Vd+Awo=";
+    "x86_64-linux" = "sha256-Zsk5UFovAxJK++RyUBvkGasSxBRYVjrgmTLIvGqlBy4=";
+    "aarch64-linux" = "sha256-UDuWc+8tOP8KySUziLnrUaI519Ea8vyDiNmHLgpnu6I=";
+    "x86_64-darwin" = "sha256-KkKFmeVQz9IrcKdhwW0GuD8+d/YP9uE2RX6b/zMTHKo=";
+    "aarch64-darwin" = "sha256-u3Q5cukKgYNxxDLnB2ZGt/socrlMiz69MXF95MY2JT0=";
+    "x86_64-windows" = "sha256-J8RZt1B6nRyRdxMBE938Aw3SACpjd0kqYZ6w2HGb7QI=";
   };
 
   # OpenCode 2.x is published as GitHub release archives, not on npm
@@ -26,7 +26,7 @@ in
 
 stdenv.mkDerivation rec {
   pname = "opencode";
-  version = "2.6.5";  # Update this to install a newer version
+  version = "2.6.6";  # Update this to install a newer version
 
   # Download platform-specific binary directly
   src = fetchurl {
